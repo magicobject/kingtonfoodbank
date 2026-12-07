@@ -25,9 +25,9 @@
   },
   "homepage": "https://github.com/magicobject/kingtonfoodbank#readme",
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
